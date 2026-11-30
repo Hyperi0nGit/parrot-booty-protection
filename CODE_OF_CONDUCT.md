@@ -1,4 +1,4 @@
-<!-- Changes made by hyperi0n & CODEX -->
+#Code assessed and modified by hyperi0n & CODEX
 # 🏴‍☠️ The Pirate's Code of Conduct
 
 ## 🦜 Our Pledge

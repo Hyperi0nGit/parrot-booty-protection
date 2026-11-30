@@ -1,5 +1,5 @@
+#Code assessed and modified by hyperi0n & CODEX
 #!/bin/bash
-# Changes made by hyperi0n & CODEX
 # Manage only PBP's own nftables table; leave other firewall rules intact.
 
 set -euo pipefail

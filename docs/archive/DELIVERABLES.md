@@ -1,4 +1,4 @@
-<!-- Changes made by hyperi0n & CODEX -->
+#Code assessed and modified by hyperi0n & CODEX
 # 🏴‍☠️ PBP CONTROL RESTORATION - DELIVERABLES
 
 ## ✅ All Requirements Met

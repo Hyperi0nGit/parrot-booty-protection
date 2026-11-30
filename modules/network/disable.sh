@@ -1,5 +1,5 @@
+#Code assessed and modified by hyperi0n & CODEX
 #!/bin/bash
-# Changes made by hyperi0n & CODEX
 
 set -euo pipefail
 

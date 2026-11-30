@@ -1,7 +1,5 @@
-#!/bin/bash
-# Changes made by hyperi0n & CODEX
-# Changes made by hyperi0n & Copilot
 #Code assessed and modified by hyperi0n & CODEX
+#!/bin/bash
 # Install PBP Reporting Dependencies
 
 set -euo pipefail

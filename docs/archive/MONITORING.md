@@ -1,4 +1,4 @@
-<!-- Changes made by hyperi0n & CODEX -->
+#Code assessed and modified by hyperi0n & CODEX
 # 📡 The Crow's Nest: DNS Monitoring Setup
 
 Keep a sharp lookout for anyone trying to scuttle your DNS defenses.

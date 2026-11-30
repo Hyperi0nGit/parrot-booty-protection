@@ -1,6 +1,5 @@
+#Code assessed and modified by hyperi0n & CODEX
 #!/bin/bash
-# Changes made by hyperi0n & CODEX
-# Changes made by hyperi0n & Copilot
 set -euo pipefail
 
 if command -v systemctl &>/dev/null; then

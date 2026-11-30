@@ -1,6 +1,5 @@
+#Code assessed and modified by hyperi0n & CODEX
 #!/bin/bash
-# Changes made by hyperi0n & CODEX
-# Changes made by hyperi0n & Copilot
 # PBP Module Registry
 
 PBP_MODULES_DIR="${PBP_MODULES_DIR:-/opt/pbp/modules}"

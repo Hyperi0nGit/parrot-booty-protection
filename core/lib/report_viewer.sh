@@ -1,6 +1,5 @@
+#Code assessed and modified by hyperi0n & CODEX
 #!/bin/bash
-# Changes made by hyperi0n & CODEX
-# Changes made by hyperi0n & Copilot
 # Report Viewer
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"

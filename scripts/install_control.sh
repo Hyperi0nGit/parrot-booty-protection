@@ -1,5 +1,5 @@
+#Code assessed and modified by hyperi0n & CODEX
 #!/usr/bin/env bash
-# Changes made by hyperi0n & CODEX
 # Install the PBP operator policy, integrity monitor, and local control UI.
 
 set -euo pipefail

@@ -1,4 +1,4 @@
-<!-- Changes made by hyperi0n & CODEX -->
+#Code assessed and modified by hyperi0n & CODEX
 # DNS VALIDATION CHECKLIST
 
 **Purpose**: Verify DNS configuration is secure and persistent  

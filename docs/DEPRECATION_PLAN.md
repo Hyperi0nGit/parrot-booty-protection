@@ -1,4 +1,4 @@
-<!-- Changes made by hyperi0n & CODEX -->
+#Code assessed and modified by hyperi0n & CODEX
 # DEPRECATION_PLAN.md
 ## Repository Cleanup Plan
 **Generated:** 2026-02-26  

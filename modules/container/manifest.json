@@ -1,5 +1,5 @@
 {
-  "changes_made": "Changes made by hyperi0n & CODEX",
+  "changes_made": "#Code assessed and modified by hyperi0n & CODEX",
   "name": "container",
   "version": "1.0.0",
   "description": "Podman rootless container security hardening",

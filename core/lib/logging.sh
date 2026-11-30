@@ -1,6 +1,5 @@
+#Code assessed and modified by hyperi0n & CODEX
 #!/bin/bash
-# Changes made by hyperi0n & CODEX
-# Changes made by hyperi0n & Copilot
 # PBP Logging Library
 
 PBP_LOG_DIR="${PBP_LOG_DIR:-/var/log/pbp}"

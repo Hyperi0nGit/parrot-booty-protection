@@ -1,4 +1,4 @@
-<!-- Changes made by hyperi0n & CODEX -->
+#Code assessed and modified by hyperi0n & CODEX
 # PBP Universal Reporting & Bug Hunt - Implementation Complete
 
 ## Summary

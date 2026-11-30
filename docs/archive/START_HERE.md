@@ -1,4 +1,4 @@
-<!-- Changes made by hyperi0n & CODEX -->
+#Code assessed and modified by hyperi0n & CODEX
 # 🏴‍☠️ START HERE - PBP Control Restoration
 
 ## What Just Happened?

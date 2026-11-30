@@ -1,4 +1,4 @@
-<!-- Changes made by hyperi0n & CODEX -->
+#Code assessed and modified by hyperi0n & CODEX
 # DNS Sovereignty Guard - Implementation Complete
 
 **Date**: 2026-02-26  

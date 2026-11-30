@@ -1,7 +1,5 @@
-#!/usr/bin/env bash
-# Changes made by hyperi0n & CODEX
-# Changes made by hyperi0n & Copilot
 #Code assessed and modified by hyperi0n & CODEX
+#!/usr/bin/env bash
 # PBP Runtime Upgrade Script
 
 set -euo pipefail
